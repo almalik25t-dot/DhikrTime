@@ -1,7 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://github.com/almalik25-dot/DhikrTime/releases/download/v1.0.0/DhikrTime-v1.0.0.apk",
-  "messageTa": "புதிய அப்டேட் வந்துள்ளது!",
-  "messageEn": "A new update is available!"
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://github.com/almalik25t-dot/DhikrTime/releases/download/v1.1/app-release.apk",
+  "releaseNotes": "அஸ்ஸலாமு அலைக்கும் ஸ்மைலி சேர்க்கப்பட்டுள்ளது."
 }
